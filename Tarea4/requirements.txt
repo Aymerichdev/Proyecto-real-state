@@ -1,0 +1,30 @@
+# Procesamiento de documentos
+pypdf==5.1.0
+langchain==0.3.13
+langchain-community==0.3.13
+langchain-core==0.3.29
+
+# Embeddings y base vectorial
+sentence-transformers==3.3.1
+chromadb==0.5.23
+
+# LLM
+openai==1.59.3
+
+# Observabilidad
+langfuse==2.56.0
+
+# Interfaz web
+streamlit==1.41.1
+
+# Utilidades
+python-dotenv==1.0.1
+tiktoken==0.8.0
+numpy==1.26.4
+pandas==2.2.3
+
+# Para web search (segunda entrega)
+duckduckgo-search==7.1.1
+
+# Para Jupyter
+ipykernel==6.29.5

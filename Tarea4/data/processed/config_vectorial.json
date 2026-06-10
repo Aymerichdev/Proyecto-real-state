@@ -1,0 +1,38 @@
+{
+  "collection_name": "apuntes_ia_v2",
+  "vector_store_path": "c:\\Users\\alber\\Desktop\\TEC\\Semestre 1 2026\\IA\\Tareas\\Tarea4\\data\\vector_store",
+  "embedding_model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "embedding_dimension": 384,
+  "total_fragmentos": 660,
+  "estrategia_segmentacion": "semantica",
+  "semanas_disponibles": [
+    "Semana 11",
+    "Semana 2",
+    "Semana 6",
+    "Semana 8",
+    "Semana 9",
+    "Semana 10",
+    "Semana 3",
+    "Semana 13",
+    "Semana 1",
+    "Semana 4",
+    "Semana 5",
+    "Semana 7"
+  ],
+  "autores_disponibles": [
+    "Kevin Jimenez Molinares",
+    "Jose Maria Vindas Ortiz",
+    "Jose Sequeira Chacon",
+    "Daro Espinoza Aguilar",
+    "Anthony Fuentes Calvo",
+    "Victor Aymerich",
+    "Allan Bolaos Barrientos",
+    "Jose Miguel Gonzalez Barrantes",
+    "Output\nLinear",
+    "Kevin Jimnez Molinares",
+    "Fabricio Picado Alvarado",
+    "Luis David Blanco Lscarez",
+    "Alexander Brenes Garita"
+  ],
+  "fecha_creacion": "2026-05-30 16:54:53"
+}

@@ -1,0 +1,42 @@
+{
+  "total_pdfs_procesados": 47,
+  "total_fragmentos": 75,
+  "estrategia_segmentacion": "parrafos",
+  "parametros_segmentacion": {
+    "min_tamano": 200
+  },
+  "fecha_procesamiento": "2026-05-30T01:50:09.625544",
+  "archivos_generados": {
+    "fragments_jsonl": "c:\\Users\\alber\\Desktop\\TEC\\Semestre 1 2026\\IA\\Tareas\\Tarea4\\data\\processed\\fragments.jsonl",
+    "fragments_json": "c:\\Users\\alber\\Desktop\\TEC\\Semestre 1 2026\\IA\\Tareas\\Tarea4\\data\\processed\\fragments.json"
+  },
+  "autores_encontrados": [
+    "Alexander Brenes Garita",
+    "Victor Aymerich",
+    "Fabricio Picado Alvarado",
+    "Jose Maria Vindas Ortiz",
+    "Kevin Jimnez Molinares",
+    "Luis David Blanco Lscarez",
+    "Jose Sequeira Chacon",
+    "Jose Miguel Gonzalez Barrantes",
+    "Daro Espinoza Aguilar",
+    "Anthony Fuentes Calvo",
+    "Kevin Jimenez Molinares",
+    "Allan Bolaos Barrientos",
+    "Output\nLinear"
+  ],
+  "semanas_encontradas": [
+    "Semana 2",
+    "Semana 4",
+    "Semana 8",
+    "Semana 7",
+    "Semana 6",
+    "Semana 11",
+    "Semana 1",
+    "Semana 5",
+    "Semana 10",
+    "Semana 9",
+    "Semana 3",
+    "Semana 13"
+  ]
+}
